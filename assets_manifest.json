@@ -1,0 +1,38 @@
+[
+  {
+    "file": "models/pose_landmarker_lite.task",
+    "url": "https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Lite/resolve/main/pose_landmarker_lite.task",
+    "source": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker",
+    "author": "Google AI Edge / LiteRT community",
+    "license": "Apache-2.0",
+    "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "modified": false
+  },
+  {
+    "file": "samples/Squats_Wikipedia.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Squats_Wikipedia.webm",
+    "source": "https://commons.wikimedia.org/wiki/File:Squats_Wikipedia.webm",
+    "author": "CRiles23",
+    "license": "CC BY-SA 3.0",
+    "sha256": "d37c07d2ae87af305a7e74ad0dc41f71281e20a0eac5a15247e792d1d56a4b32",
+    "modified": false
+  },
+  {
+    "file": "samples/side_squats.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kettlebell_Racked_Squats_%28side_view%29.webm",
+    "source": "https://commons.wikimedia.org/wiki/File:Kettlebell_Racked_Squats_(side_view).webm",
+    "author": "Taco fleur / Cavemantraining",
+    "license": "CC BY-SA 4.0",
+    "sha256": "5e0ded0810d73db0acfb3bbdf71a181e512607db16c1fde8d2ed30bb18ca840d",
+    "modified": false
+  },
+  {
+    "file": "samples/rack_squat.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Squat_-_exercise_demonstration_video.webm",
+    "source": "https://commons.wikimedia.org/wiki/File:Squat_-_exercise_demonstration_video.webm",
+    "author": "FitnessScape",
+    "license": "CC BY 3.0",
+    "sha256": "2440985661c3533a4ce78472b0f4577dbdf023aff3f8f9a225bbb5ff8071b1e9",
+    "modified": false
+  }
+]

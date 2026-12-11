@@ -1,0 +1,33 @@
+MediaPipe Pose Landmarker Lite
+Source: https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker
+Download: https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Lite/resolve/main/pose_landmarker_lite.task
+Model owner/publisher: Google AI Edge / LiteRT community
+License: Apache License 2.0. https://www.apache.org/licenses/LICENSE-2.0
+The pretrained model is not trained by this student project.
+
+Squats Wikipedia.webm
+Author: CRiles23
+Source: https://commons.wikimedia.org/wiki/File:Squats_Wikipedia.webm
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+License link: https://creativecommons.org/licenses/by-sa/3.0/
+Original input video is unchanged. Annotated video, cropped frames and screenshots
+containing this video are adaptations with added landmarks, counters and captions,
+and are distributed under CC BY-SA 3.0. No endorsement by the author is implied.
+
+side_squats.webm (original title: Kettlebell Racked Squats (side view).webm)
+Author: Taco fleur / Cavemantraining
+Source: https://commons.wikimedia.org/wiki/File:Kettlebell_Racked_Squats_(side_view).webm
+License: CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/
+Original input unchanged. Annotated footage and GUI recordings containing it
+have added skeletons, metrics and controls and are shared under CC BY-SA 4.0.
+
+rack_squat.webm (original title: Squat - exercise demonstration video.webm)
+Author: FitnessScape
+Source: https://commons.wikimedia.org/wiki/File:Squat_-_exercise_demonstration_video.webm
+License: CC BY 3.0. https://creativecommons.org/licenses/by/3.0/
+Input unchanged; derived images add pose estimates and captions.
+
+Third-party packages: MediaPipe, OpenCV contrib, NumPy, Pillow and their dependencies.
+Their respective licenses remain applicable; inspect installed package metadata
+and requirements-lock.txt. The program is a course project, not a substitute for
+professional movement assessment.
