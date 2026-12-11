@@ -1,0 +1,33 @@
+{
+  "description": "构造序列验证，非真实视频性能或泛化准确率",
+  "rows": [
+    {
+      "case": "normal",
+      "expected_qualified": 1,
+      "single_threshold": 1,
+      "hysteresis_only": 1,
+      "final": 1
+    },
+    {
+      "case": "shallow",
+      "expected_qualified": 0,
+      "single_threshold": 0,
+      "hysteresis_only": 0,
+      "final": 0
+    },
+    {
+      "case": "threshold_noise",
+      "expected_qualified": 0,
+      "single_threshold": 8,
+      "hysteresis_only": 1,
+      "final": 0
+    },
+    {
+      "case": "lost_at_bottom",
+      "expected_qualified": 0,
+      "single_threshold": 1,
+      "hysteresis_only": 0,
+      "final": 0
+    }
+  ]
+}

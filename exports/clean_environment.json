@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "tests": 37,
+  "test_exit": 0,
+  "video_exit": 0,
+  "qualified": 6,
+  "python": "D:\\python课程\\tmp\\course_project_build\\clean_env\\Scripts\\python.exe",
+  "installation": "仅用锁定wheel离线安装的全新虚拟环境"
+}

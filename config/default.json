@@ -1,0 +1,17 @@
+{
+  "quality": 0.5,
+  "stand_angle": 160,
+  "enter_angle": 145,
+  "bottom_angle": 110,
+  "rise_angle": 120,
+  "stand_ms": 300,
+  "enter_ms": 150,
+  "bottom_ms": 200,
+  "rise_ms": 150,
+  "loss_ms": 250,
+  "min_rep_ms": 800,
+  "max_rep_ms": 12000,
+  "lean_angle": 55,
+  "lean_ms": 400,
+  "smooth_tau_ms": 100
+}

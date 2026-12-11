@@ -1,0 +1,19 @@
+{
+  "verified_features": [
+    "开始",
+    "暂停",
+    "继续",
+    "结束保存",
+    "历史明细",
+    "CSV导出",
+    "合成输入明确标注"
+  ],
+  "capture_errors": [],
+  "completed_walkthroughs": 2,
+  "source": "此前已完成的两轮GUI技术走查工具输出，非最终真人演示",
+  "successful_sessions": [
+    "10eb7fda667f41f3a792c6727645a6f4",
+    "456efda5e38e491d8709111d825c048b"
+  ],
+  "student_demonstration": "按本人要求，后续由白宗育亲自录制；当前不交付代理制作的演示录像"
+}

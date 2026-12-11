@@ -1,0 +1,44 @@
+{
+  "tp": 6,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "manual_count": 6,
+  "predicted_count": 6,
+  "absolute_count_error": 0,
+  "matches": [
+    {
+      "manual": 14.5,
+      "predicted": 14.567,
+      "error": 0.067
+    },
+    {
+      "manual": 39.0,
+      "predicted": 39.167,
+      "error": 0.167
+    },
+    {
+      "manual": 30.5,
+      "predicted": 30.7,
+      "error": 0.2
+    },
+    {
+      "manual": 7.0,
+      "predicted": 7.233,
+      "error": 0.233
+    },
+    {
+      "manual": 22.5,
+      "predicted": 22.833,
+      "error": 0.333
+    },
+    {
+      "manual": 46.5,
+      "predicted": 47.0,
+      "error": 0.5
+    }
+  ],
+  "limitation": "同一开发视频参与了关键点质量阈值调参；仅报告该视频复测一致性，不能解释为独立留出或多人泛化准确率"
+}

@@ -1,0 +1,42 @@
+test_bottom_199 (test_core.CounterTests.test_bottom_199) ... ok
+test_bottom_200 (test_core.CounterTests.test_bottom_200) ... ok
+test_config_rejects_invalid_ranges (test_core.CounterTests.test_config_rejects_invalid_ranges) ... ok
+test_duplicate_timestamp_rejected (test_core.CounterTests.test_duplicate_timestamp_rejected) ... ok
+test_gap_interrupts (test_core.CounterTests.test_gap_interrupts) ... ok
+test_lean_warning_not_disqualifier (test_core.CounterTests.test_lean_warning_not_disqualifier) ... ok
+test_long_loss_interrupts_once (test_core.CounterTests.test_long_loss_interrupts_once) ... ok
+test_loss_does_not_satisfy_bottom_hold (test_core.CounterTests.test_loss_does_not_satisfy_bottom_hold) ... ok
+test_no_start_without_stand (test_core.CounterTests.test_no_start_without_stand) ... ok
+test_noise_does_not_count (test_core.CounterTests.test_noise_does_not_count) ... ok
+test_repeat_bottom (test_core.CounterTests.test_repeat_bottom) ... ok
+test_shallow (test_core.CounterTests.test_shallow) ... ok
+test_short_enter (test_core.CounterTests.test_short_enter) ... ok
+test_short_loss_resumes (test_core.CounterTests.test_short_loss_resumes) ... ok
+test_stop_interrupts (test_core.CounterTests.test_stop_interrupts) ... ok
+test_ten_reps (test_core.CounterTests.test_ten_reps) ... ok
+test_too_slow (test_core.CounterTests.test_too_slow) ... ok
+test_aspect_ratio (test_core.GeometryTests.test_aspect_ratio) ... ok
+test_nan (test_core.GeometryTests.test_nan) ... ok
+test_out_of_frame (test_core.GeometryTests.test_out_of_frame) ... ok
+test_right_angle (test_core.GeometryTests.test_right_angle) ... ok
+test_straight (test_core.GeometryTests.test_straight) ... ok
+test_time_smoothing (test_core.GeometryTests.test_time_smoothing) ... ok
+test_zero_vector (test_core.GeometryTests.test_zero_vector) ... ok
+test_csv_bom_and_chinese (test_core.StorageTests.test_csv_bom_and_chinese) ... ok
+test_empty_csv_has_header (test_core.StorageTests.test_empty_csv_has_header) ... ok
+test_failed_save_retains_snapshot (test_core.StorageTests.test_failed_save_retains_snapshot) ... ok
+test_idempotent_save_and_derived_counts (test_core.StorageTests.test_idempotent_save_and_derived_counts) ... ok
+test_recover_running (test_core.StorageTests.test_recover_running) ... ok
+test_second_instance_cannot_abort_active_session (test_core.StorageTests.test_second_instance_cannot_abort_active_session) ... ok
+test_transaction_rolls_back (test_core.StorageTests.test_transaction_rolls_back) ... ok
+test_demo_uses_real_counter_and_emits_end (test_pipeline.PipelineTests.test_demo_uses_real_counter_and_emits_end) ... ok
+test_missing_model_is_recoverable (test_pipeline.PipelineTests.test_missing_model_is_recoverable) ... ok
+test_stop_releases_and_finishes (test_pipeline.PipelineTests.test_stop_releases_and_finishes) ... ok
+test_close_finalizes_before_app_exit (test_recorder.RecorderTests.test_close_finalizes_before_app_exit) ... ok
+test_f8_starts_then_stops_and_releases (test_recorder.RecorderTests.test_f8_starts_then_stops_and_releases) ... ok
+test_no_recording_before_f8 (test_recorder.RecorderTests.test_no_recording_before_f8) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.573s
+
+OK

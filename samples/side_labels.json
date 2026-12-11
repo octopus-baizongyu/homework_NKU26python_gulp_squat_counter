@@ -1,0 +1,8 @@
+{
+  "file": "side_squats.webm",
+  "annotation_method": "人工检查每0.5秒原始画面，标记恢复站立时刻；时间精度约0.5秒，不依赖系统角度或事件输出生成标签",
+  "scope": "4.0至47.5秒的六次侧身深蹲；前后的拿起与放下壶铃不作为目标运动",
+  "qualified_return_seconds": [7.0, 14.5, 22.5, 30.5, 39.0, 46.5],
+  "development_sample": true,
+  "cross_subject_holdout": false
+}

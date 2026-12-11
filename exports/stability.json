@@ -1,0 +1,9 @@
+{
+  "requested_seconds": 900.0,
+  "elapsed_seconds": 920.943,
+  "completed": true,
+  "sessions": 34,
+  "frames": 53686,
+  "errors": [],
+  "scope": "同一公开样例连续真实模型回放；不是多人准确率或摄像头GUI帧率验证"
+}

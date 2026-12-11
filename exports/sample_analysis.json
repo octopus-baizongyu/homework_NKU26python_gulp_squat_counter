@@ -1,0 +1,38 @@
+{
+  "session_id": "673eb8ecc0924c6db248f286785891d8",
+  "source": "video",
+  "input": "samples\\Squats_Wikipedia.webm",
+  "frames": 1579,
+  "pose_valid_frames": 14,
+  "wall_seconds": 27.204,
+  "analysis_ms_mean": 16.182,
+  "analysis_ms_p95": 26.851,
+  "active_ms": 52653,
+  "repetitions": [],
+  "events": [],
+  "error": null,
+  "config": {
+    "quality": 0.5,
+    "stand_angle": 160,
+    "enter_angle": 145,
+    "bottom_angle": 110,
+    "rise_angle": 120,
+    "stand_ms": 300,
+    "enter_ms": 150,
+    "bottom_ms": 200,
+    "rise_ms": 150,
+    "loss_ms": 250,
+    "min_rep_ms": 800,
+    "max_rep_ms": 12000,
+    "lean_angle": 55,
+    "lean_ms": 400,
+    "smooth_tau_ms": 100
+  },
+  "model_hash": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+  "environment": {
+    "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+  },
+  "qualified": 0
+}
